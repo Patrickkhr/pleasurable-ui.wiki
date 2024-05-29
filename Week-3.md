@@ -104,6 +104,15 @@ function startConfetti() {
 
 ```
 
+Ook heb ik toegevoegd dat als javascript enabled is dat dan de class "preview-enhanced" wordt toegevoegd en door de class is de knop zichtbaar.
+
+``` js
+
+// if javascript is enabled add the class "preview-enhanced"
+button_preview.classList.add("preview-enhanced");
+
+```
+
 # Integreren ✈️
 
 We hebben mijn pull request gemerged ['create playlist feature'](https://github.com/lisavanmansom/pleasurable-ui/pull/21).  
