@@ -99,7 +99,7 @@ image_preview.addEventListener('change', function(event) {
 
 # Integreren ✈️
 
-We hebben de pull request van lisa gemerged ['own-playlist section'](https://github.com/lisavanmansom/pleasurable-ui/pull/10).
+We hebben de pull request van lisa gemerged ['own-playlist section'](https://github.com/lisavanmansom/pleasurable-ui/pull/10).  
 Mijn pull request: https://github.com/lisavanmansom/pleasurable-ui/pull/11
 
 <img width="668" alt="image" src="https://github.com/Patrickkhr/pleasurable-ui/assets/143999685/df67c592-f7ce-43d3-a119-564a864d405f">
