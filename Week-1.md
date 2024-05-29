@@ -143,4 +143,4 @@ Op de Render website:
 * Build en deploy from vanuit je Git repository;
 * Connect je repository;
 * Volg de aangegeven stappen;
-* Deploy je website en ga live;
+* Deploy je website en ga live
