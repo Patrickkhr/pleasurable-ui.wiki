@@ -6,6 +6,7 @@ Ik ben bezig geweest met de feature "create a playlist" meer pleasurable te make
 
 <img width="1439" alt="image" src="https://github.com/lisavanmansom/pleasurable-ui/assets/143999685/7686d241-0600-41ab-884f-2897b5175f67">
 
+### CSS
 
 CSS van de overlay en van de valid enhancement. Voor de overlay heb ik gebruikt gemaakt van :target en voor de valid enhancement heb ik gebruik gemaakt van :valid.
 ``` css
@@ -56,6 +57,8 @@ CSS van de overlay en van de valid enhancement. Voor de overlay heb ik gebruikt 
 }
 
 ```
+
+### Javascript
 
 De Javscript die ik gebruikt heb voor de image preview en van de confetti functie.
 ``` js 
