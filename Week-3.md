@@ -118,3 +118,8 @@ button_preview.classList.add("preview-enhanced");
 We hebben mijn pull request gemerged ['create playlist feature'](https://github.com/lisavanmansom/pleasurable-ui/pull/21).  
 
 <img width="1293" alt="image" src="https://github.com/Patrickkhr/pleasurable-ui/assets/143999685/c8aafb19-4ede-44fd-8656-fefa09c3eaa2">
+
+# Testen ✅ 
+
+<img width="530" alt="image" src="https://github.com/Patrickkhr/pleasurable-ui/assets/143999685/ada2b5cf-d8e6-4582-82e0-8c94cc72b480">
+
