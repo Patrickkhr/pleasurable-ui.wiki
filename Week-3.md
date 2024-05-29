@@ -57,7 +57,7 @@ CSS van de overlay en van de valid enhancement. Voor de overlay heb ik gebruikt 
 
 ```
 
-De Javscript die ik gebruikt heb voor de image preview en van de confetti functie
+De Javscript die ik gebruikt heb voor de image preview en van de confetti functie.
 ``` js 
 
 // if javascript is working add the class "preview-enhanced"
