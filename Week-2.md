@@ -39,6 +39,9 @@ Wanneer er een playlist gemaakt wordt moet de playlist met de gekozen naam en af
             </div>
 
 ```
+
+#CSS
+
 Voor de create playlist overlay heb ik gebruik gemaakt van :target 
 
 ``` css
@@ -73,6 +76,8 @@ Voor de create playlist overlay heb ik gebruik gemaakt van :target
 }
 
 ```
+
+### Javascript
 
 De javscript voor de preview van de image
 
