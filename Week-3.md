@@ -1,6 +1,8 @@
 # Bouwen ⚒
 
-Ik ben bezig geweest met de feature "create a playlist" meer pleasurable te maken. Ik heb dit gemaakt volgens progressive enhancement en om het meer pleasurable te maken heb ik een transition toegevoegd bij het openen en sluiten van de overlay, de button wordt groen als de input valid is en er komt confetti wanneer je een image hebt toegevoegd.
+Ik ben bezig geweest met de feature "create a playlist" meer pleasurable te maken. Ik heb dit gemaakt volgens progressive enhancement en om het meer pleasurable te maken heb ik een transition toegevoegd bij het openen en sluiten van de overlay, de button wordt groen als de input valid is en er komt confetti wanneer je een image hebt toegevoegd. 
+
+bron: https://www.nngroup.com/articles/theory-user-delight/#toc-hierarchy-of-user-needs-1
 
 <img width="280" alt="image" src="https://github.com/lisavanmansom/pleasurable-ui/assets/143999685/2028240e-2432-44fb-8f97-7fbf7f5b45f8">
 
